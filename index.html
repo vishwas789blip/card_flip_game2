@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Card Flip Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="game-wrap">
+    <header>
+      <h1>Card Flip Memory Game</h1>
+      <div class="controls">
+        <div class="stat" id="moves">Moves: 0</div>
+        <div class="stat" id="matches">Matches: 0</div>
+        <div class="stat" id="timer">Time: 0s</div>
+        <button id="reset">Restart</button>
+      </div>
+    </header>
+    <main>
+      <section class="board" id="board"></section>
+    </main>
+  </div>
+
+  <!-- Difficulty Modal -->
+  <div class="modal" id="levelModal">
+    <div class="modal-content">
+      <h2>Select Difficulty</h2>
+      <button class="level-btn" data-level="easy">Easy (8 cards)</button>
+      <button class="level-btn" data-level="medium">Medium (16 cards)</button>
+      <button class="level-btn" data-level="hard">Hard (24 cards)</button>
+    </div>
+  </div>
+
+  <!-- Start Modal -->
+  <div class="modal hidden" id="startModal">
+    <div class="modal-content">
+      <h2>Ready?</h2>
+      <button id="startBtn">Start Game</button>
+    </div>
+  </div>
+
+  <!-- Win Modal -->
+  <div class="modal hidden" id="winModal">
+    <div class="modal-content">
+      <h2>You Won 🎉</h2>
+      <p id="winStats"></p>
+      <button id="closeModal">Play Again</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
